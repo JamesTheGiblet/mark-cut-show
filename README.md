@@ -2,7 +2,7 @@
 
 A lightweight method for building things, with or without AI: claim, evidence, decision, record.
 
-- [mark-cut-show.md](mark-cut-show.md): how the three practices work together (v0.1, draft)
+- [mark-cut-show.md](docs/methodology/mark-cut-show.md): how the three practices work together (v0.1, draft)
 
 The practices each have their own repo:
 
